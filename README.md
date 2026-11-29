@@ -81,10 +81,15 @@ npm run dev
 
 ## Live Demo
 
-- Deployed URL: `[Add your deployed frontend/backend URL here]`
+Runs locally — see **How to Run the Project** section above. Clone the repo, run `npm run install:all` and `npm run dev`, then open `http://localhost:5173`.
 
 ## Screenshots
 
-- `[Onboarding & Career Explorer screenshot placeholder]`
-- `[Skill Gap Radar Chart & Metro-Map Roadmap screenshot placeholder]`
-- `[Adaptive Re-plan "What Changed" & Mock Interview screenshot placeholder]`
+**Step 1 — Set Your Origin (Onboarding)**
+![Onboarding screen showing student profile form with skill chips and weekly hours slider](screenshots/onboarding.jpg)
+
+**Step 2 — Top 3 Career Destinations (AI Career Explorer)**
+![Career Explorer showing AI/ML Engineer at 96% match, Data Scientist at 94%, Full Stack Developer at 68% with India salary ranges](screenshots/career-explorer.jpg)
+
+**Step 4 — Skill Gap Radar Chart & Role Readiness Score**
+![Skill Gap Analysis showing radar chart comparing student vs target role, 30% readiness, HAVE/PARTIAL/MISSING classification and "What If" simulator](screenshots/skill-gap.jpg)
