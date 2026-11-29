@@ -77,7 +77,7 @@ npm run dev
 
 ## Demo Video
 
-- Google Drive Link: `[Add your Google Drive demo video link here]`
+- [Watch CareerGPS Demo on Google Drive](https://drive.google.com/file/d/1sexVFeKoIaUaLVaDZnIrY3ZNqzaHnIa1/view?usp=sharing)
 
 ## Live Demo
 
